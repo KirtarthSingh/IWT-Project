@@ -27,7 +27,7 @@ LiquorLux is a demo online store for wines, beers and spirits, designed around t
 
 ## 🌐 Live Website
 
-👉 **[https://akshit0718.github.io/IWT_Project/](https:/KirtarthSingh.github.io/IWT-Project/)**
+👉 **[(https:/KirtarthSingh.github.io/IWT-Project/)](https://kirtarthsingh.github.io/IWT-Project/)**
 
 ## 🛠️ Built With
 
